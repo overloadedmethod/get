@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LLM-Life: AI NPC mod for STALKER Anomaly and GAMMA, download</title>
+<meta name="description" content="Talk to stalkers out loud and they answer. Free AI NPC mod for S.T.A.L.K.E.R. Anomaly 1.5.3 and GAMMA: download, install, run. Мод с ИИ-NPC для Сталкер Anomaly и GAMMA.">
+<link rel="canonical" href="https://overloadedmethod.github.io/get/">
+<meta property="og:title" content="LLM-Life, AI NPC mod for STALKER Anomaly">
+<meta property="og:description" content="Talk to stalkers out loud and they answer. Free, for Anomaly 1.5.3 and GAMMA.">
+<meta property="og:image" content="https://overloadedmethod.github.io/get/valley.jpg">
+<meta property="og:url" content="https://overloadedmethod.github.io/get/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Tape;src:url(LampaTape.ttf)}
+@font-face{font-family:Text;src:url(LampaText.ttf)}
+body{margin:0;min-height:100vh;display:flex;align-items:flex-end;background:#1e201c url(valley.jpg) 60% 50%/cover fixed;color:#cecfc6;font:22px/1.35 Text,sans-serif}
+main{padding:6vmin;max-width:34em;background:linear-gradient(90deg,#1e201ce0,#1e201c90)}
+h1{font:400 clamp(64px,12vmin,120px)/1 Tape,sans-serif;margin:0}
+a{color:inherit}
+#get{display:inline-block;margin:.6em 0;padding:.35em .8em;background:#cecfc6;color:#1e201c;font-size:1.5em;text-decoration:none}
+#get:focus-visible,#get:hover{background:#fff}
+small{font-size:.85em}
+ol{margin:.4em 0 .8em;padding-left:1.2em}
+h2{font:inherit;font-size:1.2em;margin:.8em 0 0}
+nav a{margin-right:1em}
+</style>
+<main>
+<h1>LLM-LIFE</h1>
+<div>Stalkers in Anomaly 1.5.3 and GAMMA that talk, remember and do their own thing. You speak, they answer out loud.<br>
+<span lang="ru">Мод с ИИ-NPC для Anomaly 1.5.3 и GAMMA: говоришь вслух, сталкеры отвечают голосом.</span></div>
+<a id="get" href="https://github.com/overloadedmethod/LLM-Life-releases/releases/latest">Download now / Скачать</a>
+<div><small id="what">Windows launcher, from GitHub.</small></div>
+<h2>Install and run</h2>
+<ol>
+<li>Run the launcher, pick your game or Mod Organizer folder.</li>
+<li>Paste an <a href="https://openrouter.ai/keys">OpenRouter key</a>, press Set key.</li>
+<li>Press Download models, Install, then Play.</li>
+<li>In game hold Numpad . and talk, or type with Numpad Enter.</li>
+</ol>
+<h2 lang="ru">Как поставить</h2>
+<ol lang="ru">
+<li>Запусти лаунчер, укажи папку игры или Mod Organizer.</li>
+<li>Вставь <a href="https://openrouter.ai/keys">ключ OpenRouter</a>, нажми Set key.</li>
+<li>Нажми Download models, Install, потом Play.</li>
+<li>В игре держи Numpad . и говори или пиши через Numpad Enter.</li>
+</ol>
+<div><small>The mod is free. The AI model costs about 5 to 10 cents an hour on your own OpenRouter account. Voices need an Nvidia card.<br>
+<span lang="ru">Мод бесплатный, модель стоит центов 5-10 в час через твой OpenRouter. Для голосов нужна карта Nvidia.</span></small></div>
+<nav><p><a href="https://discord.gg/yTfVgx99EM">Discord</a><a href="https://www.youtube.com/@fpvova7189">YouTube</a><a href="https://github.com/overloadedmethod/LLM-Life-releases#readme">Full guide</a></p></nav>
+<small>Fan-made mod, not affiliated with GSC Game World.</small>
+</main>
+<script>
+// The button always works: without this answer (offline, API limit) it opens the latest release page.
+fetch("https://api.github.com/repos/overloadedmethod/LLM-Life-releases/releases/latest").then(r => r.ok ? r.json() : Promise.reject(r.status)).then(r => {
+  const a = r.assets.find(a => /^llm-life-launcher-.*\.exe$/.test(a.name));
+  if (!a) return;
+  document.getElementById("get").href = a.browser_download_url;
+  document.getElementById("what").textContent = `${a.name}, ${Math.round(a.size / 1048576)} MB, ${r.published_at.slice(0, 10)}, from GitHub.`;
+}).catch(() => {});
+</script>
+</html>
