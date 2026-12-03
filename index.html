@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LLM-Life: AI NPC mod for STALKER Anomaly and GAMMA, download</title>
@@ -26,6 +27,8 @@ ol{margin:.4em 0 .8em;padding-left:1.2em}
 h2{font:inherit;font-size:1.2em;margin:.8em 0 0}
 nav a{margin-right:1em}
 </style>
+</head>
+<body>
 <main>
 <h1>LLM-LIFE</h1>
 <div>Stalkers in Anomaly 1.5.3 and GAMMA that talk, remember and do their own thing. You speak, they answer out loud.<br>
@@ -60,4 +63,5 @@ fetch("https://api.github.com/repos/overloadedmethod/LLM-Life-releases/releases/
   document.getElementById("what").textContent = `${a.name}, ${Math.round(a.size / 1048576)} MB, ${r.published_at.slice(0, 10)}, from GitHub.`;
 }).catch(() => {});
 </script>
+</body>
 </html>
