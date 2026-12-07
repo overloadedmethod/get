@@ -20,49 +20,68 @@ body{margin:0;min-height:100vh;display:flex;align-items:flex-end;background:#1e2
 main{padding:6vmin;max-width:34em;background:linear-gradient(90deg,#1e201ce0,#1e201c90)}
 h1{font:400 clamp(64px,12vmin,120px)/1 Tape,sans-serif;margin:0}
 a{color:inherit}
-#get{display:inline-block;margin:.6em 0;padding:.35em .8em;background:#cecfc6;color:#1e201c;font-size:1.5em;text-decoration:none}
-#get:focus-visible,#get:hover{background:#fff}
+.get{display:inline-block;margin:.6em 0;padding:.35em .8em;background:#cecfc6;color:#1e201c;font-size:1.5em;text-decoration:none}
+.get:focus-visible,.get:hover{background:#fff}
 small{font-size:.85em}
 ol{margin:.4em 0 .8em;padding-left:1.2em}
 h2{font:inherit;font-size:1.2em;margin:.8em 0 0}
 nav a{margin-right:1em}
+#lang{margin:.4em 0 .6em;display:flex;gap:.4em}
+#lang a{display:flex;flex-direction:column;align-items:center;gap:.25em;padding:.4em .9em;border:2px solid #cecfc6;text-decoration:none;font-weight:700}
+#lang svg{display:block;outline:1px solid #0006}
+html[data-l=en] #lang [data-l=en],html[data-l=ru] #lang [data-l=ru]{background:#cecfc6;color:#1e201c}
+html[data-l=en] section.ru,html[data-l=ru] section.en{display:none}
 </style>
 </head>
 <body>
 <main>
 <h1>LLM-LIFE</h1>
-<div>Stalkers in Anomaly 1.5.3 and GAMMA that talk, remember and do their own thing. You speak, they answer out loud.<br>
-<span lang="ru">Мод с ИИ-NPC для Anomaly 1.5.3 и GAMMA: говоришь вслух, сталкеры отвечают голосом.</span></div>
-<a id="get" href="https://github.com/overloadedmethod/LLM-Life-releases/releases/latest">Download now / Скачать</a>
-<div><small id="what">Windows launcher, from GitHub.</small></div>
+<p id="lang"><a href="#en" data-l="en"><svg viewBox="0 0 19 13" width="36" height="24"><path fill="#fff" d="M0 0h19v13H0z"/><path fill="#b22234" d="M0 0h19v1H0z"/><path fill="#b22234" d="M0 2h19v1H0z"/><path fill="#b22234" d="M0 4h19v1H0z"/><path fill="#b22234" d="M0 6h19v1H0z"/><path fill="#b22234" d="M0 8h19v1H0z"/><path fill="#b22234" d="M0 10h19v1H0z"/><path fill="#b22234" d="M0 12h19v1H0z"/><path fill="#3c3b6e" d="M0 0h7.6v7H0z"/><circle cx="0.7" cy="0.55" r=".25" fill="#fff"/><circle cx="2.0" cy="0.55" r=".25" fill="#fff"/><circle cx="3.3" cy="0.55" r=".25" fill="#fff"/><circle cx="4.6000000000000005" cy="0.55" r=".25" fill="#fff"/><circle cx="5.9" cy="0.55" r=".25" fill="#fff"/><circle cx="7.2" cy="0.55" r=".25" fill="#fff"/><circle cx="1.35" cy="1.35" r=".25" fill="#fff"/><circle cx="2.65" cy="1.35" r=".25" fill="#fff"/><circle cx="3.9499999999999997" cy="1.35" r=".25" fill="#fff"/><circle cx="5.250000000000001" cy="1.35" r=".25" fill="#fff"/><circle cx="6.550000000000001" cy="1.35" r=".25" fill="#fff"/><circle cx="0.7" cy="2.1500000000000004" r=".25" fill="#fff"/><circle cx="2.0" cy="2.1500000000000004" r=".25" fill="#fff"/><circle cx="3.3" cy="2.1500000000000004" r=".25" fill="#fff"/><circle cx="4.6000000000000005" cy="2.1500000000000004" r=".25" fill="#fff"/><circle cx="5.9" cy="2.1500000000000004" r=".25" fill="#fff"/><circle cx="7.2" cy="2.1500000000000004" r=".25" fill="#fff"/><circle cx="1.35" cy="2.95" r=".25" fill="#fff"/><circle cx="2.65" cy="2.95" r=".25" fill="#fff"/><circle cx="3.9499999999999997" cy="2.95" r=".25" fill="#fff"/><circle cx="5.250000000000001" cy="2.95" r=".25" fill="#fff"/><circle cx="6.550000000000001" cy="2.95" r=".25" fill="#fff"/><circle cx="0.7" cy="3.75" r=".25" fill="#fff"/><circle cx="2.0" cy="3.75" r=".25" fill="#fff"/><circle cx="3.3" cy="3.75" r=".25" fill="#fff"/><circle cx="4.6000000000000005" cy="3.75" r=".25" fill="#fff"/><circle cx="5.9" cy="3.75" r=".25" fill="#fff"/><circle cx="7.2" cy="3.75" r=".25" fill="#fff"/><circle cx="1.35" cy="4.55" r=".25" fill="#fff"/><circle cx="2.65" cy="4.55" r=".25" fill="#fff"/><circle cx="3.9499999999999997" cy="4.55" r=".25" fill="#fff"/><circle cx="5.250000000000001" cy="4.55" r=".25" fill="#fff"/><circle cx="6.550000000000001" cy="4.55" r=".25" fill="#fff"/><circle cx="0.7" cy="5.3500000000000005" r=".25" fill="#fff"/><circle cx="2.0" cy="5.3500000000000005" r=".25" fill="#fff"/><circle cx="3.3" cy="5.3500000000000005" r=".25" fill="#fff"/><circle cx="4.6000000000000005" cy="5.3500000000000005" r=".25" fill="#fff"/><circle cx="5.9" cy="5.3500000000000005" r=".25" fill="#fff"/><circle cx="7.2" cy="5.3500000000000005" r=".25" fill="#fff"/><circle cx="1.35" cy="6.15" r=".25" fill="#fff"/><circle cx="2.65" cy="6.15" r=".25" fill="#fff"/><circle cx="3.9499999999999997" cy="6.15" r=".25" fill="#fff"/><circle cx="5.250000000000001" cy="6.15" r=".25" fill="#fff"/><circle cx="6.550000000000001" cy="6.15" r=".25" fill="#fff"/><circle cx="0.7" cy="6.95" r=".25" fill="#fff"/><circle cx="2.0" cy="6.95" r=".25" fill="#fff"/><circle cx="3.3" cy="6.95" r=".25" fill="#fff"/><circle cx="4.6000000000000005" cy="6.95" r=".25" fill="#fff"/><circle cx="5.9" cy="6.95" r=".25" fill="#fff"/><circle cx="7.2" cy="6.95" r=".25" fill="#fff"/></svg>English</a><a href="#ru" data-l="ru"><svg viewBox="0 0 3 2" width="36" height="24"><path fill="#fff" d="M0 0h3v1H0z"/><path fill="#0039a6" d="M0 .667h3v.667H0z"/><path fill="#d52b1e" d="M0 1.333h3V2H0z"/></svg>Русский</a></p>
+<section class="en" lang="en">
+<div>Sure, we all love chatting with stalkers. Except now they talk back! Mic or keyboard, your call. Works on any Anomaly 1.5.3 modpack, GAMMA and Anthology included, of course.</div>
+<a class="get" href="https://github.com/overloadedmethod/LLM-Life-releases/releases/latest">Download now</a>
+<div><small class="what">Latest Windows launcher, from GitHub.</small></div>
 <h2>Install and run</h2>
 <ol>
 <li>Run the launcher, pick your game or Mod Organizer folder.</li>
-<li>Paste an <a href="https://openrouter.ai/keys">OpenRouter key</a>, press Set key.</li>
+<li>Paste an <a href="https://openrouter.ai/keys">OpenRouter key</a> and press Set key, or pick another service in the AI service box.</li>
 <li>Press Download models, Install, then Play.</li>
 <li>In game hold Numpad . and talk, or type with Numpad Enter.</li>
 </ol>
-<h2 lang="ru">Как поставить</h2>
-<ol lang="ru">
+<div><small>The mod is free. The AI model costs about 5 to 10 cents an hour on OpenRouter, nothing on your own PC. Voices run on any graphics card (NVIDIA, AMD, Intel; 1-2 GB free video memory). Speech recognition runs on your processor, so the card stays free for the game.</small></div>
+<div><small>Made in spare time. Support it: <a href="https://boosty.to/llm_life">Boosty</a>, <a href="https://ko-fi.com/fpvova">Ko-fi</a></small></div>
+<nav><p><a href="https://discord.gg/yTfVgx99EM">Discord</a><a href="https://t.me/+L9rOn_NPSpE4MWI0">Telegram</a><a href="https://www.youtube.com/@fpvova7189">YouTube</a><a href="https://github.com/overloadedmethod/LLM-Life-releases#readme">Full guide</a></p></nav>
+<small>Fan-made mod, not affiliated with GSC Game World.</small>
+</section>
+<section class="ru" lang="ru">
+<div>Да-да, мы все любим поговорить со сталкерами. Только теперь они ещё и отвечают! Хоть в микрофон, хоть с клавиатуры. Работает на любых сборках на Anomaly 1.5.3, включая, разумеется, GAMMA и Антологию.</div>
+<a class="get" href="https://github.com/overloadedmethod/LLM-Life-releases/releases/latest">Скачать</a>
+<div><small class="what">Последний лаунчер для Windows, с GitHub.</small></div>
+<h2>Как поставить</h2>
+<ol>
 <li>Запусти лаунчер, укажи папку игры или Mod Organizer.</li>
-<li>Вставь <a href="https://openrouter.ai/keys">ключ OpenRouter</a>, нажми Set key.</li>
+<li>Вставь <a href="https://openrouter.ai/keys">ключ OpenRouter</a> и нажми Set key или выбери другой сервис (VseGPT, свою модель) в поле AI service.</li>
 <li>Нажми Download models, Install, потом Play.</li>
 <li>В игре держи Numpad . и говори или пиши через Numpad Enter.</li>
 </ol>
-<div><small>The mod is free. The AI model costs about 5 to 10 cents an hour on your own OpenRouter account. Voices need an Nvidia card.<br>
-<span lang="ru">Мод бесплатный, модель стоит центов 5-10 в час через твой OpenRouter. Для голосов нужна карта Nvidia.</span></small></div>
-<div><small>Made in spare time. Support it: <a href="https://boosty.to/llm_life">Boosty</a>, <a href="https://ko-fi.com/fpvova">Ko-fi</a><br>
-<span lang="ru">Делается в свободное время. Поддержать: <a href="https://boosty.to/llm_life">Boosty</a>, <a href="https://ko-fi.com/fpvova">Ko-fi</a></span></small></div>
-<nav><p><a href="https://discord.gg/yTfVgx99EM">Discord</a><a href="https://t.me/+L9rOn_NPSpE4MWI0">Telegram</a><a href="https://www.youtube.com/@fpvova7189">YouTube</a><a href="https://github.com/overloadedmethod/LLM-Life-releases#readme">Full guide</a></p></nav>
-<small>Fan-made mod, not affiliated with GSC Game World.</small>
+<div><small>Мод бесплатный. Модель через OpenRouter стоит центов 5-10 в час, своя на ПК ничего. Голоса работают на любой видеокарте (NVIDIA, AMD, Intel; 1-2 ГБ свободной видеопамяти). Распознавание речи идёт на процессоре, видеокарта остаётся игре.</small></div>
+<div><small>Делается в свободное время. Поддержать: <a href="https://boosty.to/llm_life">Boosty</a>, <a href="https://ko-fi.com/fpvova">Ko-fi</a></small></div>
+<nav><p><a href="https://t.me/+L9rOn_NPSpE4MWI0">Telegram</a><a href="https://discord.gg/yTfVgx99EM">Discord</a><a href="https://www.youtube.com/@fpvova7189">YouTube</a><a href="https://github.com/overloadedmethod/LLM-Life-releases#readme">Полное руководство (англ.)</a></p></nav>
+<small>Фанатский мод, не связан с GSC Game World.</small>
+</section>
 </main>
 <script>
+// No script: both languages show, one under the other. Otherwise the reader's language, switchable, remembered.
+const pick = l => { document.documentElement.dataset.l = l; localStorage.lang = l; };
+pick(location.hash === "#ru" || location.hash === "#en" ? location.hash.slice(1)
+  : localStorage.lang || (/^(ru|uk|be|kk)\b/.test(navigator.language) ? "ru" : "en"));
+document.querySelectorAll("#lang a").forEach(a => a.onclick = () => pick(a.dataset.l));
 // The button always works: without this answer (offline, API limit) it opens the latest release page.
 fetch("https://api.github.com/repos/overloadedmethod/LLM-Life-releases/releases/latest").then(r => r.ok ? r.json() : Promise.reject(r.status)).then(r => {
   const a = r.assets.find(a => /^llm-life-launcher-.*\.exe$/.test(a.name));
   if (!a) return;
-  document.getElementById("get").href = a.browser_download_url;
-  document.getElementById("what").textContent = `${a.name}, ${Math.round(a.size / 1048576)} MB, ${r.published_at.slice(0, 10)}, from GitHub.`;
+  document.querySelectorAll(".get").forEach(b => b.href = a.browser_download_url);
+  document.querySelectorAll(".what").forEach(w => w.textContent += ` ${Math.round(a.size / 1048576)} MB, ${r.published_at.slice(0, 10)}.`);
 }).catch(() => {});
 </script>
 </body>
